@@ -1,0 +1,13 @@
+{
+  "name": "zwei-gesichter",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "corpus": "node eval/corpus.js",
+    "eval": "node eval/run.js"
+  },
+  "devDependencies": {
+    "@xmldom/xmldom": "0.9.12"
+  }
+}

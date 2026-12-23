@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Zwei Gesichter: sagt die Rechnung dasselbe wie ihr XML?</title>
+  <meta name="description" content="Vergleicht bei einer ZUGFeRD-Rechnung die gedruckte Seite mit dem eingebetteten XML. Die Datei bleibt im Browser.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; font-src data: blob:; form-action 'none'; base-uri 'none'">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="src/page.js"></script>
+</head>
+<body>
+  <main>
+    <section class="human" aria-labelledby="title">
+      <header>
+        <h1 id="title">Zwei Gesichter</h1>
+        <p>Bei einer ZUGFeRD-Rechnung liest der Mensch das PDF, das System bucht das XML. Sagen beide dasselbe?</p>
+        <div class="open">
+          <div role="group" aria-label="Beispielrechnungen">
+            <button type="button" data-example="iban" aria-pressed="false">Andere IBAN</button>
+            <button type="button" data-example="amounts" aria-pressed="false">Andere Beträge</button>
+            <button type="button" data-example="match" aria-pressed="false">Beide gleich</button>
+          </div>
+          <input type="file" id="file" accept="application/pdf,.pdf" class="unseen">
+          <label for="file">Eigene Rechnung öffnen</label>
+          <p><span class="drag-hint">oder hierher ziehen. </span>Die Datei bleibt auf Ihrem Gerät, nichts wird hochgeladen.</p>
+        </div>
+      </header>
+      <h2>Das liest der Mensch</h2>
+      <div id="paper" tabindex="0" role="region" aria-label="Die Rechnung, wie ein Mensch sie liest"></div>
+    </section>
+
+    <section class="system" aria-labelledby="system-title">
+      <h2 id="system-title">Das bucht das System</h2>
+      <div id="verdict" role="status"></div>
+      <ul id="values"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <dl>
+      <dt class="found">gefunden</dt>
+      <dd>Der Wert aus dem XML steht auf der Seite.</dd>
+      <dt class="differs">weicht ab</dt>
+      <dd>Wo dieser Wert stehen sollte, steht ein anderer. Bitte nachsehen: Auch das Programm kann sich irren.</dd>
+      <dt class="missing">nicht auffindbar</dt>
+      <dd>Weder dieser noch ein anderer Wert für das Feld wurde erkannt, etwa bei einem Scan. Das ist kein Widerspruch.</dd>
+    </dl>
+    <div>
+      <p>Weicht bei einer hybriden E-Rechnung das XML vom Bildteil ab, geht umsatzsteuerlich das XML vor (<a href="https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/Umsatzsteuer-Anwendungserlass/2024-10-15-obligatorische-elektronische-rechnung.pdf?__blob=publicationFile">BMF-Schreiben vom 15. Oktober 2024</a>, Rn. 31). Das gilt bei ZUGFeRD ab Version 2.0.1, nicht für die Profile MINIMUM und BASIC-WL (Rn. 30). Das ist ein Hinweis, keine Rechtsberatung.</p>
+      <p>Verglichen werden acht Felder, keine Positionen. Texterkennung für Scans gibt es nicht. Ob das XML selbst gültig ist, prüfen Werkzeuge wie der KoSIT-Validator.</p>
+      <p>Die Beispiele stammen aus dem <a href="https://github.com/ZUGFeRD/corpus">ZUGFeRD-Korpus</a> (Apache-2.0). Bei „Andere IBAN“ wurde die IBAN im XML für diese Seite ausgetauscht, „Andere Beträge“ ist unverändert. Es sind ältere Testdateien, die hier nur die Technik zeigen.</p>
+    </div>
+  </footer>
+</body>
+</html>

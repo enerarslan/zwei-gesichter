@@ -1,0 +1,664 @@
+{
+ "development": {
+  "files": 151,
+  "readable": 147,
+  "distinct": 66,
+  "renderedFromXml": 67,
+  "contradicting": 13,
+  "distinctContradicting": 9,
+  "canBeEInvoice": 111,
+  "contradictingCanBeEInvoice": 6,
+  "unreadable": [
+   {
+    "file": "FX-With-UBL-REC50304330.pdf",
+    "problem": "XML is not a ZUGFeRD invoice"
+   },
+   {
+    "file": "MustangGnuaccountingBeispielRE-20140519_499.pdf",
+    "problem": "XML is not a ZUGFeRD invoice"
+   },
+   {
+    "file": "MustangGnuaccountingBeispielRE-20140522_501.pdf",
+    "problem": "XML is not a ZUGFeRD invoice"
+   },
+   {
+    "file": "RE-E-974-Hetzner_2016-01-19_R0005532486.pdf",
+    "problem": "no embedded XML"
+   }
+  ],
+  "flagged": [
+   {
+    "file": "MustangGnuaccountingBeispielRE-20150613_503.pdf",
+    "guideline": "urn:ferd:CrossIndustryDocument:invoice:1p0:comfort",
+    "field": "net",
+    "xml": 49600,
+    "page": "358,00",
+    "verdict": "real"
+   },
+   {
+    "file": "MustangGnuaccountingBeispielRE-20150613_503.pdf",
+    "guideline": "urn:ferd:CrossIndustryDocument:invoice:1p0:comfort",
+    "field": "tax",
+    "xml": 7504,
+    "page": "48,82",
+    "verdict": "real"
+   },
+   {
+    "file": "MustangGnuaccountingBeispielRE-20150613_503.pdf",
+    "guideline": "urn:ferd:CrossIndustryDocument:invoice:1p0:comfort",
+    "field": "gross",
+    "xml": 57104,
+    "page": "406,82",
+    "verdict": "real"
+   },
+   {
+    "file": "MustangGnuaccountingBeispielRE-20150613_503.pdf",
+    "guideline": "urn:ferd:CrossIndustryDocument:invoice:1p0:comfort",
+    "field": "due",
+    "xml": 57104,
+    "page": "406,82",
+    "verdict": "real"
+   },
+   {
+    "file": "MustangGnuaccountingBeispielRE-20151008_504.pdf",
+    "guideline": "urn:ferd:CrossIndustryDocument:invoice:1p0:comfort",
+    "field": "date",
+    "xml": "2014-10-08",
+    "page": "08.10.2015",
+    "verdict": "real"
+   },
+   {
+    "file": "MustangGnuaccountingBeispielRE-20151008_504new.pdf",
+    "guideline": "urn:ferd:CrossIndustryDocument:invoice:1p0:extended",
+    "field": "date",
+    "xml": "2014-10-08",
+    "page": "08.10.2015",
+    "verdict": "real"
+   },
+   {
+    "file": "MustangGnuaccountingBeispielRE-20201121_508_withBOM.pdf",
+    "guideline": "urn:cen.eu:en16931:2017",
+    "field": "number",
+    "xml": "RE-20201121/508",
+    "page": "RE-20190610/507",
+    "verdict": "real"
+   },
+   {
+    "file": "MustangGnuaccountingBeispielRE-20201121_508_withBOM.pdf",
+    "guideline": "urn:cen.eu:en16931:2017",
+    "field": "date",
+    "xml": "2020-11-21",
+    "page": "2019-06-10",
+    "verdict": "real"
+   },
+   {
+    "file": "ZUGFeRD_1p0_COMFORT_Rechnungskorrektur.pdf",
+    "guideline": "urn:ferd:CrossIndustryDocument:invoice:1p0:comfort",
+    "field": "due",
+    "xml": 0,
+    "page": "8,79",
+    "verdict": "undecidable"
+   },
+   {
+    "file": "ZUGFeRD_1p0_EXTENDED_Rechnungskorrektur.pdf",
+    "guideline": "urn:ferd:CrossIndustryDocument:invoice:1p0:extended",
+    "field": "due",
+    "xml": 0,
+    "page": "8,79",
+    "verdict": "undecidable"
+   },
+   {
+    "file": "ZUGFeRD_2.0_fully_compliant_complete.pdf",
+    "guideline": "urn:cen.eu:en16931:2017",
+    "field": "tax",
+    "xml": 623922,
+    "page": "4.925,70",
+    "verdict": "real"
+   },
+   {
+    "file": "ZUGFeRD_2.0_fully_compliant_complete.pdf",
+    "guideline": "urn:cen.eu:en16931:2017",
+    "field": "gross",
+    "xml": 3907722,
+    "page": "37.763,70",
+    "verdict": "real"
+   },
+   {
+    "file": "ZUGFeRD_2.0_fully_compliant_complete.pdf",
+    "guideline": "urn:cen.eu:en16931:2017",
+    "field": "due",
+    "xml": 3907722,
+    "page": "37.763,70",
+    "verdict": "real"
+   },
+   {
+    "file": "ZUGFeRD_2_fully_compliant_complete.pdf",
+    "guideline": "urn:cen.eu:en16931:2017",
+    "field": "tax",
+    "xml": 623922,
+    "page": "4.925,70",
+    "verdict": "real"
+   },
+   {
+    "file": "ZUGFeRD_2_fully_compliant_complete.pdf",
+    "guideline": "urn:cen.eu:en16931:2017",
+    "field": "gross",
+    "xml": 3907722,
+    "page": "37.763,70",
+    "verdict": "real"
+   },
+   {
+    "file": "ZUGFeRD_2_fully_compliant_complete.pdf",
+    "guideline": "urn:cen.eu:en16931:2017",
+    "field": "due",
+    "xml": 3907722,
+    "page": "37.763,70",
+    "verdict": "real"
+   },
+   {
+    "file": "acme_invoice-42_ZUGFeRD.pdf",
+    "guideline": "urn:ferd:CrossIndustryDocument:invoice:1p0:basic",
+    "field": "number",
+    "xml": "20131122-42",
+    "page": "42",
+    "verdict": "real"
+   },
+   {
+    "file": "acme_invoice-42_ZUGFeRD.pdf",
+    "guideline": "urn:ferd:CrossIndustryDocument:invoice:1p0:basic",
+    "field": "date",
+    "xml": "2014-11-08",
+    "page": "31.01.2014",
+    "verdict": "real"
+   },
+   {
+    "file": "acme_invoice-42_ZUGFeRD.pdf",
+    "guideline": "urn:ferd:CrossIndustryDocument:invoice:1p0:basic",
+    "field": "tax",
+    "xml": 1900,
+    "page": "269,80",
+    "verdict": "real"
+   },
+   {
+    "file": "acme_invoice-42_ZUGFeRD.pdf",
+    "guideline": "urn:ferd:CrossIndustryDocument:invoice:1p0:basic",
+    "field": "gross",
+    "xml": 11900,
+    "page": "1.589,80",
+    "verdict": "real"
+   },
+   {
+    "file": "factur-x-invalid-xml-encoding-attribute.pdf",
+    "guideline": "urn:cen.eu:en16931:2017",
+    "field": "number",
+    "xml": "RE-20201121/508",
+    "page": "RE-20190610/507",
+    "verdict": "real"
+   },
+   {
+    "file": "factur-x-invalid-xml-encoding-attribute.pdf",
+    "guideline": "urn:cen.eu:en16931:2017",
+    "field": "date",
+    "xml": "2020-11-21",
+    "page": "2019-06-10",
+    "verdict": "real"
+   },
+   {
+    "file": "fail1.pdf",
+    "guideline": "urn:ferd:CrossIndustryDocument:invoice:1p0:komfort",
+    "field": "date",
+    "xml": "2014-10-08",
+    "page": "08.10.2015",
+    "verdict": "real"
+   },
+   {
+    "file": "fail2.pdf",
+    "guideline": "urn:ferd:CrossIndustryDocument:invoice:1p0:comfort",
+    "field": "date",
+    "xml": "2014-10-08",
+    "page": "08.10.2015",
+    "verdict": "real"
+   },
+   {
+    "file": "sample_inofficial_20190125_atgp_factur-x_v_1_0.pdf",
+    "guideline": "urn:cen.eu:en16931:2017",
+    "field": "number",
+    "xml": "FA-2017-0010",
+    "page": "RE-20190121/507",
+    "verdict": "real"
+   },
+   {
+    "file": "sample_inofficial_20190125_atgp_factur-x_v_1_0.pdf",
+    "guideline": "urn:cen.eu:en16931:2017",
+    "field": "date",
+    "xml": "2017-11-13",
+    "page": "21.01.2019",
+    "verdict": "real"
+   },
+   {
+    "file": "sample_inofficial_20190125_atgp_factur-x_v_1_0.pdf",
+    "guideline": "urn:cen.eu:en16931:2017",
+    "field": "net",
+    "xml": 62490,
+    "page": "496,00",
+    "verdict": "real"
+   },
+   {
+    "file": "sample_inofficial_20190125_atgp_factur-x_v_1_0.pdf",
+    "guideline": "urn:cen.eu:en16931:2017",
+    "field": "tax",
+    "xml": 4625,
+    "page": "75,04",
+    "verdict": "real"
+   },
+   {
+    "file": "sample_inofficial_20190125_atgp_factur-x_v_1_0.pdf",
+    "guideline": "urn:cen.eu:en16931:2017",
+    "field": "gross",
+    "xml": 67115,
+    "page": "571,04",
+    "verdict": "real"
+   },
+   {
+    "file": "sample_inofficial_20190125_atgp_factur-x_v_1_0.pdf",
+    "guideline": "urn:cen.eu:en16931:2017",
+    "field": "due",
+    "xml": 47015,
+    "page": "571,04",
+    "verdict": "real"
+   },
+   {
+    "file": "sample_inofficial_20190125_atgp_factur-x_v_1_0.pdf",
+    "guideline": "urn:cen.eu:en16931:2017",
+    "field": "iban",
+    "xml": "FR2012421242124212421242124",
+    "page": "DE88200800000970375700",
+    "verdict": "real"
+   },
+   {
+    "file": "sample_inofficial_20190125_atgp_factur-x_v_1_0.pdf",
+    "guideline": "urn:cen.eu:en16931:2017",
+    "field": "vatId",
+    "xml": "FR11999999998",
+    "page": "DE136695976",
+    "verdict": "real"
+   },
+   {
+    "file": "wrongFilename.pdf",
+    "guideline": "urn:cen.eu:en16931:2017",
+    "field": "due",
+    "xml": 57204,
+    "page": "571.04",
+    "verdict": "real"
+   },
+   {
+    "file": "zugferd_2p1_BASIC-WL_Einfach.pdf",
+    "guideline": "urn:factur-x.eu:1p0:basicwl",
+    "field": "iban",
+    "xml": "FR2012421242124212421242124",
+    "page": "DE2012421242124212421242124",
+    "verdict": "real"
+   }
+  ],
+  "unchanged": {
+   "number": {
+    "found": 140,
+    "unlabelled": 0,
+    "differs": 4,
+    "missing": 3,
+    "absent": 0
+   },
+   "date": {
+    "found": 137,
+    "unlabelled": 2,
+    "differs": 8,
+    "missing": 0,
+    "absent": 0
+   },
+   "net": {
+    "found": 141,
+    "unlabelled": 2,
+    "differs": 2,
+    "missing": 1,
+    "absent": 1
+   },
+   "tax": {
+    "found": 142,
+    "unlabelled": 0,
+    "differs": 5,
+    "missing": 0,
+    "absent": 0
+   },
+   "gross": {
+    "found": 131,
+    "unlabelled": 11,
+    "differs": 5,
+    "missing": 0,
+    "absent": 0
+   },
+   "due": {
+    "found": 133,
+    "unlabelled": 4,
+    "differs": 7,
+    "missing": 0,
+    "absent": 3
+   },
+   "iban": {
+    "found": 60,
+    "unlabelled": 0,
+    "differs": 2,
+    "missing": 2,
+    "absent": 83
+   },
+   "vatId": {
+    "found": 138,
+    "unlabelled": 0,
+    "differs": 1,
+    "missing": 0,
+    "absent": 8
+   }
+  },
+  "changed": {
+   "number": {
+    "found": 0,
+    "unlabelled": 0,
+    "differs": 140,
+    "missing": 0,
+    "absent": 0
+   },
+   "date": {
+    "found": 1,
+    "unlabelled": 0,
+    "differs": 136,
+    "missing": 2,
+    "absent": 0
+   },
+   "net": {
+    "found": 0,
+    "unlabelled": 0,
+    "differs": 141,
+    "missing": 2,
+    "absent": 0
+   },
+   "tax": {
+    "found": 0,
+    "unlabelled": 0,
+    "differs": 142,
+    "missing": 0,
+    "absent": 0
+   },
+   "gross": {
+    "found": 0,
+    "unlabelled": 0,
+    "differs": 131,
+    "missing": 11,
+    "absent": 0
+   },
+   "due": {
+    "found": 0,
+    "unlabelled": 0,
+    "differs": 133,
+    "missing": 4,
+    "absent": 0
+   },
+   "iban": {
+    "found": 0,
+    "unlabelled": 0,
+    "differs": 59,
+    "missing": 1,
+    "absent": 0
+   },
+   "vatId": {
+    "found": 0,
+    "unlabelled": 0,
+    "differs": 137,
+    "missing": 1,
+    "absent": 0
+   }
+  },
+  "swapped": {
+   "number": {
+    "found": 2,
+    "unlabelled": 0,
+    "differs": 138,
+    "missing": 0,
+    "absent": 0
+   },
+   "date": {
+    "found": 7,
+    "unlabelled": 2,
+    "differs": 117,
+    "missing": 0,
+    "absent": 0
+   },
+   "net": {
+    "found": 0,
+    "unlabelled": 8,
+    "differs": 135,
+    "missing": 0,
+    "absent": 0
+   },
+   "tax": {
+    "found": 7,
+    "unlabelled": 6,
+    "differs": 129,
+    "missing": 0,
+    "absent": 0
+   },
+   "gross": {
+    "found": 0,
+    "unlabelled": 17,
+    "differs": 125,
+    "missing": 0,
+    "absent": 0
+   },
+   "due": {
+    "found": 0,
+    "unlabelled": 28,
+    "differs": 109,
+    "missing": 0,
+    "absent": 0
+   },
+   "iban": {
+    "found": 9,
+    "unlabelled": 0,
+    "differs": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "vatId": {
+    "found": 9,
+    "unlabelled": 0,
+    "differs": 20,
+    "missing": 0,
+    "absent": 0
+   }
+  }
+ },
+ "test": {
+  "files": 61,
+  "readable": 61,
+  "distinct": 57,
+  "renderedFromXml": 61,
+  "contradicting": 0,
+  "distinctContradicting": 0,
+  "canBeEInvoice": 57,
+  "contradictingCanBeEInvoice": 0,
+  "unreadable": [],
+  "flagged": [],
+  "unchanged": {
+   "number": {
+    "found": 61,
+    "unlabelled": 0,
+    "differs": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "date": {
+    "found": 61,
+    "unlabelled": 0,
+    "differs": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "net": {
+    "found": 61,
+    "unlabelled": 0,
+    "differs": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "tax": {
+    "found": 61,
+    "unlabelled": 0,
+    "differs": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "gross": {
+    "found": 61,
+    "unlabelled": 0,
+    "differs": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "due": {
+    "found": 61,
+    "unlabelled": 0,
+    "differs": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "iban": {
+    "found": 35,
+    "unlabelled": 0,
+    "differs": 0,
+    "missing": 0,
+    "absent": 26
+   },
+   "vatId": {
+    "found": 58,
+    "unlabelled": 0,
+    "differs": 0,
+    "missing": 0,
+    "absent": 3
+   }
+  },
+  "changed": {
+   "number": {
+    "found": 0,
+    "unlabelled": 0,
+    "differs": 61,
+    "missing": 0,
+    "absent": 0
+   },
+   "date": {
+    "found": 0,
+    "unlabelled": 0,
+    "differs": 61,
+    "missing": 0,
+    "absent": 0
+   },
+   "net": {
+    "found": 0,
+    "unlabelled": 0,
+    "differs": 61,
+    "missing": 0,
+    "absent": 0
+   },
+   "tax": {
+    "found": 0,
+    "unlabelled": 0,
+    "differs": 56,
+    "missing": 5,
+    "absent": 0
+   },
+   "gross": {
+    "found": 0,
+    "unlabelled": 0,
+    "differs": 61,
+    "missing": 0,
+    "absent": 0
+   },
+   "due": {
+    "found": 0,
+    "unlabelled": 0,
+    "differs": 61,
+    "missing": 0,
+    "absent": 0
+   },
+   "iban": {
+    "found": 0,
+    "unlabelled": 0,
+    "differs": 35,
+    "missing": 0,
+    "absent": 0
+   },
+   "vatId": {
+    "found": 0,
+    "unlabelled": 0,
+    "differs": 57,
+    "missing": 1,
+    "absent": 0
+   }
+  },
+  "swapped": {
+   "number": {
+    "found": 1,
+    "unlabelled": 0,
+    "differs": 60,
+    "missing": 0,
+    "absent": 0
+   },
+   "date": {
+    "found": 3,
+    "unlabelled": 0,
+    "differs": 58,
+    "missing": 0,
+    "absent": 0
+   },
+   "net": {
+    "found": 1,
+    "unlabelled": 0,
+    "differs": 60,
+    "missing": 0,
+    "absent": 0
+   },
+   "tax": {
+    "found": 4,
+    "unlabelled": 5,
+    "differs": 52,
+    "missing": 0,
+    "absent": 0
+   },
+   "gross": {
+    "found": 0,
+    "unlabelled": 0,
+    "differs": 61,
+    "missing": 0,
+    "absent": 0
+   },
+   "due": {
+    "found": 0,
+    "unlabelled": 0,
+    "differs": 61,
+    "missing": 0,
+    "absent": 0
+   },
+   "iban": {
+    "found": 4,
+    "unlabelled": 0,
+    "differs": 0,
+    "missing": 0,
+    "absent": 0
+   },
+   "vatId": {
+    "found": 20,
+    "unlabelled": 0,
+    "differs": 0,
+    "missing": 0,
+    "absent": 0
+   }
+  }
+ }
+}

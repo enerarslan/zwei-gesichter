@@ -1,0 +1,120 @@
+{
+ "note": "Outcomes of the two runs on files not seen before. The errors found were then fixed in src/core.js, so these numbers cannot be reproduced with the current code; core is the sha256 of the version used.",
+ "runs": [
+  {
+   "name": "first",
+   "files": 94,
+   "what": "ZUGFeRD/corpus, all sellers except the four used for development",
+   "core": "fffede4a5394913fe56b1756ffc3488466feb1b97b3ede3b7b068d62f7f0613f",
+   "unchanged": {
+    "number": {"found": 84, "differs": 8, "missing": 2, "absent": 0},
+    "date": {"found": 86, "differs": 1, "missing": 7, "absent": 0},
+    "net": {"found": 90, "differs": 2, "missing": 1, "absent": 1},
+    "tax": {"found": 76, "differs": 18, "missing": 0, "absent": 0},
+    "gross": {"found": 91, "differs": 3, "missing": 0, "absent": 0},
+    "due": {"found": 87, "differs": 2, "missing": 3, "absent": 2},
+    "iban": {"found": 42, "differs": 1, "missing": 0, "absent": 51},
+    "vatId": {"found": 86, "differs": 1, "missing": 0, "absent": 7}
+   },
+   "changed": {
+    "number": {"found": 0, "differs": 81, "missing": 3, "absent": 0},
+    "date": {"found": 0, "differs": 72, "missing": 14, "absent": 0},
+    "net": {"found": 0, "differs": 82, "missing": 8, "absent": 0},
+    "tax": {"found": 0, "differs": 72, "missing": 4, "absent": 0},
+    "gross": {"found": 0, "differs": 72, "missing": 19, "absent": 0},
+    "due": {"found": 0, "differs": 73, "missing": 14, "absent": 0},
+    "iban": {"found": 0, "differs": 41, "missing": 1, "absent": 0},
+    "vatId": {"found": 0, "differs": 86, "missing": 0, "absent": 0}
+   },
+   "swapped": {
+    "number": {"found": 4, "differs": 80, "missing": 0, "absent": 0},
+    "date": {"found": 19, "differs": 57, "missing": 0, "absent": 0},
+    "net": {"found": 8, "differs": 82, "missing": 0, "absent": 0},
+    "tax": {"found": 5, "differs": 71, "missing": 0, "absent": 0},
+    "gross": {"found": 19, "differs": 72, "missing": 0, "absent": 0},
+    "due": {"found": 32, "differs": 55, "missing": 0, "absent": 0},
+    "iban": {"found": 9, "differs": 0, "missing": 0, "absent": 0},
+    "vatId": {"found": 25, "differs": 0, "missing": 0, "absent": 0}
+   },
+   "flagged": [
+    {"file": "additional-data-sample-1.pdf", "field": "number", "xml": "R87654321012345", "page": "4100130013294", "verdict": "toolError", "cause": "item number taken for the invoice number"},
+    {"file": "additional-data-sample-1.pdf", "field": "tax", "xml": 7000, "page": "3,00", "verdict": "toolError", "cause": "freight charge next to a VAT rate taken for the tax total"},
+    {"file": "ZUGFeRD_1p0_COMFORT_Haftpflichtversicherung_Versicherungssteuer.pdf", "field": "number", "xml": "01.234.567.8-2014-1", "page": "24", "verdict": "toolError", "cause": "day of a written date taken for the invoice number"},
+    {"file": "ZUGFeRD_1p0_EXTENDED_Kostenrechnung.pdf", "field": "number", "xml": "KR87654321012", "page": "B610061523500010", "verdict": "toolError", "cause": "order number taken for the invoice number"},
+    {"file": "ZUGFeRD_1p0_EXTENDED_Warenrechnung.pdf", "field": "number", "xml": "R87654321012345", "page": "4100130013294", "verdict": "toolError", "cause": "item number taken for the invoice number"},
+    {"file": "ZUGFeRD_1p0_EXTENDED_Warenrechnung.pdf", "field": "tax", "xml": 7000, "page": "3,00", "verdict": "toolError", "cause": "freight charge next to a VAT rate taken for the tax total"},
+    {"file": "acme_invoice-42_ZUGFeRD.pdf", "field": "number", "xml": "20131122-42", "page": "42", "verdict": "real"},
+    {"file": "acme_invoice-42_ZUGFeRD.pdf", "field": "date", "xml": "2014-11-08", "page": "31.01.2014", "verdict": "real"},
+    {"file": "acme_invoice-42_ZUGFeRD.pdf", "field": "tax", "xml": 1900, "page": "269,80", "verdict": "real"},
+    {"file": "acme_invoice-42_ZUGFeRD.pdf", "field": "gross", "xml": 11900, "page": "1.589,80", "verdict": "real"},
+    {"file": "MustangGnuaccountingBeispielRE-20150613_503.pdf", "field": "net", "xml": 49600, "page": "358,00", "verdict": "real"},
+    {"file": "MustangGnuaccountingBeispielRE-20150613_503.pdf", "field": "tax", "xml": 7504, "page": "48,82", "verdict": "real"},
+    {"file": "MustangGnuaccountingBeispielRE-20150613_503.pdf", "field": "gross", "xml": 57104, "page": "406,82", "verdict": "real"},
+    {"file": "MustangGnuaccountingBeispielRE-20150613_503.pdf", "field": "due", "xml": 57104, "page": "406,82", "verdict": "real"},
+    {"file": "Avoir_FR_type381_BASIC.pdf", "field": "tax", "xml": 1499, "page": "10,89", "verdict": "toolError", "cause": "tax of one rate taken for the total; the label \"Total taxes\" was unknown"},
+    {"file": "Facture_FR_BASICWL.pdf", "field": "tax", "xml": 4625, "page": "29,87", "verdict": "toolError", "cause": "tax of one rate taken for the total; the label \"Total taxes\" was unknown"},
+    {"file": "Facture_FR_MINIMUM.pdf", "field": "tax", "xml": 4625, "page": "29,87", "verdict": "toolError", "cause": "tax of one rate taken for the total; the label \"Total taxes\" was unknown"},
+    {"file": "MustangGnuaccountingBeispielRE-20201121_508_withBOM.pdf", "field": "number", "xml": "RE-20201121/508", "page": "RE-20190610/507", "verdict": "real"},
+    {"file": "sample_inofficial_20190125_atgp_factur-x_v_1_0.pdf", "field": "number", "xml": "FA-2017-0010", "page": "RE-20190121/507", "verdict": "real"},
+    {"file": "sample_inofficial_20190125_atgp_factur-x_v_1_0.pdf", "field": "net", "xml": 62490, "page": "496,00", "verdict": "real"},
+    {"file": "sample_inofficial_20190125_atgp_factur-x_v_1_0.pdf", "field": "tax", "xml": 4625, "page": "75,04", "verdict": "real"},
+    {"file": "sample_inofficial_20190125_atgp_factur-x_v_1_0.pdf", "field": "gross", "xml": 67115, "page": "571,04", "verdict": "real"},
+    {"file": "sample_inofficial_20190125_atgp_factur-x_v_1_0.pdf", "field": "due", "xml": 47015, "page": "571,04", "verdict": "real"},
+    {"file": "sample_inofficial_20190125_atgp_factur-x_v_1_0.pdf", "field": "iban", "xml": "FR2012421242124212421242124", "page": "DE88200800000970375700", "verdict": "real"},
+    {"file": "sample_inofficial_20190125_atgp_factur-x_v_1_0.pdf", "field": "vatId", "xml": "FR11999999998", "page": "DE136695976", "verdict": "real"},
+    {"file": "zugferd_2p0_BASIC_Rechnungskorrektur.pdf", "field": "tax", "xml": -112, "page": "0,20", "verdict": "toolError", "cause": "tax of one rate taken for the total; the minus sign stands on its own line"},
+    {"file": "zugferd_2p0_EN16931_Rechnungskorrektur.pdf", "field": "tax", "xml": -112, "page": "0,20", "verdict": "toolError", "cause": "tax of one rate taken for the total; the minus sign stands on its own line"},
+    {"file": "Avoir_FR_type380_BASIC.pdf", "field": "tax", "xml": -1499, "page": "10,89", "verdict": "toolError", "cause": "tax of one rate taken for the total; the label \"Total taxes\" was unknown"},
+    {"file": "Avoir_FR_type380_EN16931.pdf", "field": "tax", "xml": -1499, "page": "10,89", "verdict": "toolError", "cause": "tax of one rate taken for the total; the label \"Total taxes\" was unknown"},
+    {"file": "Avoir_FR_type380_MINIMUM.pdf", "field": "tax", "xml": -1499, "page": "10,89", "verdict": "toolError", "cause": "tax of one rate taken for the total; the label \"Total taxes\" was unknown"},
+    {"file": "Avoir_FR_type381_BASICWL.pdf", "field": "tax", "xml": 1499, "page": "10,89", "verdict": "toolError", "cause": "tax of one rate taken for the total; the label \"Total taxes\" was unknown"},
+    {"file": "Avoir_FR_type381_EN16931.pdf", "field": "tax", "xml": 1499, "page": "10,89", "verdict": "toolError", "cause": "tax of one rate taken for the total; the label \"Total taxes\" was unknown"},
+    {"file": "Avoir_FR_type381_MINIMUM.pdf", "field": "tax", "xml": 1499, "page": "10,89", "verdict": "toolError", "cause": "tax of one rate taken for the total; the label \"Total taxes\" was unknown"},
+    {"file": "Facture_FR_BASIC.pdf", "field": "tax", "xml": 4625, "page": "29,87", "verdict": "toolError", "cause": "tax of one rate taken for the total; the label \"Total taxes\" was unknown"},
+    {"file": "Facture_FR_EN16931.pdf", "field": "tax", "xml": 4625, "page": "29,87", "verdict": "toolError", "cause": "tax of one rate taken for the total; the label \"Total taxes\" was unknown"},
+    {"file": "factur-x-invalid-xml-encoding-attribute.pdf", "field": "number", "xml": "RE-20201121/508", "page": "RE-20190610/507", "verdict": "real"}
+   ]
+  },
+  {
+   "name": "second",
+   "files": 61,
+   "what": "ZUGFeRD 2.5.2 samples from ZUGFeRD/mustangproject",
+   "core": "90ede869cc3c5555d705f9d24bb7addd06fd2ddb9988e7de8d60275df8894e7f",
+   "unchanged": {
+    "number": {"found": 61, "differs": 0, "missing": 0, "absent": 0},
+    "date": {"found": 61, "differs": 0, "missing": 0, "absent": 0},
+    "net": {"found": 61, "differs": 0, "missing": 0, "absent": 0},
+    "tax": {"found": 58, "differs": 3, "missing": 0, "absent": 0},
+    "gross": {"found": 61, "differs": 0, "missing": 0, "absent": 0},
+    "due": {"found": 61, "differs": 0, "missing": 0, "absent": 0},
+    "iban": {"found": 35, "differs": 0, "missing": 0, "absent": 26},
+    "vatId": {"found": 58, "differs": 0, "missing": 0, "absent": 3}
+   },
+   "changed": {
+    "number": {"found": 0, "differs": 61, "missing": 0, "absent": 0},
+    "date": {"found": 0, "differs": 61, "missing": 0, "absent": 0},
+    "net": {"found": 0, "differs": 61, "missing": 0, "absent": 0},
+    "tax": {"found": 0, "differs": 53, "missing": 5, "absent": 0},
+    "gross": {"found": 0, "differs": 61, "missing": 0, "absent": 0},
+    "due": {"found": 0, "differs": 61, "missing": 0, "absent": 0},
+    "iban": {"found": 0, "differs": 35, "missing": 0, "absent": 0},
+    "vatId": {"found": 0, "differs": 57, "missing": 1, "absent": 0}
+   },
+   "swapped": {
+    "number": {"found": 1, "differs": 60, "missing": 0, "absent": 0},
+    "date": {"found": 3, "differs": 58, "missing": 0, "absent": 0},
+    "net": {"found": 1, "differs": 60, "missing": 0, "absent": 0},
+    "tax": {"found": 9, "differs": 49, "missing": 0, "absent": 0},
+    "gross": {"found": 0, "differs": 61, "missing": 0, "absent": 0},
+    "due": {"found": 0, "differs": 61, "missing": 0, "absent": 0},
+    "iban": {"found": 4, "differs": 0, "missing": 0, "absent": 0},
+    "vatId": {"found": 20, "differs": 0, "missing": 0, "absent": 0}
+   },
+   "flagged": [
+    {"file": "E11_01_Haftpflichtversicherung_Versicherungssteuer_fx.pdf", "field": "tax", "xml": 0, "page": "17,20", "verdict": "toolError", "cause": "the total is printed without decimals (\"0\", \"70\"), so another amount was taken"},
+    {"file": "E14_01_Kraftfahrversicherung_fx.pdf", "field": "tax", "xml": 0, "page": "22,35", "verdict": "toolError", "cause": "the total is printed without decimals (\"0\", \"70\"), so another amount was taken"},
+    {"file": "X19_01_Warenrechnung_fx.pdf", "field": "tax", "xml": 7000, "page": "3,00", "verdict": "toolError", "cause": "the total is printed without decimals (\"0\", \"70\"), so another amount was taken"}
+   ]
+  }
+ ]
+}

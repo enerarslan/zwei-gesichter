@@ -1,0 +1,20 @@
+{
+ "reviewer": "AI assistant, by reading the rendered pages; not yet confirmed by a person",
+ "files": {
+  "MustangGnuaccountingBeispielRE-20150613_503.pdf": {"folder": "ZUGFeRDv1/correct/Mustangproject", "verdict": "real", "fields": ["net", "tax", "gross", "due"], "note": "The quantities of two items are swapped: the page bills 200 balloons and 400 litres, the XML 400 and 200. All totals differ."},
+  "MustangGnuaccountingBeispielRE-20151008_504.pdf": {"folder": "ZUGFeRDv1/correct/Mustangproject", "verdict": "real", "fields": ["date"], "note": "Page: 8 October 2015, XML: 8 October 2014."},
+  "MustangGnuaccountingBeispielRE-20151008_504new.pdf": {"folder": "ZUGFeRDv1/correct/Mustangproject", "verdict": "real", "fields": ["date"], "note": "Same invoice as 504."},
+  "fail1.pdf": {"folder": "ZUGFeRDv1/fail/Mustangproject", "verdict": "real", "fields": ["date"], "note": "Same invoice as 504."},
+  "fail2.pdf": {"folder": "ZUGFeRDv1/fail/Mustangproject", "verdict": "real", "fields": ["date"], "note": "Same invoice as 504."},
+  "MustangGnuaccountingBeispielRE-20201121_508_withBOM.pdf": {"folder": "ZUGFeRDv2/correct/Mustangproject", "verdict": "real", "fields": ["number", "date"], "note": "The page shows invoice 507 of 2019, the XML is invoice 508 of 2020."},
+  "factur-x-invalid-xml-encoding-attribute.pdf": {"folder": "ZUGFeRDv2/fail/Mustangproject", "verdict": "real", "fields": ["number", "date"], "note": "The page shows invoice 507 of 2019, the XML is invoice 508 of 2020."},
+  "wrongFilename.pdf": {"folder": "ZUGFeRDv2/fail/Mustangproject", "verdict": "real", "fields": ["due"], "note": "Page: due payable 571.04, XML: 572.04."},
+  "ZUGFeRD_2.0_fully_compliant_complete.pdf": {"folder": "ZUGFeRDv2/fail", "verdict": "real", "fields": ["tax", "gross", "due"], "note": "The page charges 15 % VAT, the XML 19 % on the same net amount."},
+  "ZUGFeRD_2_fully_compliant_complete.pdf": {"folder": "ZUGFeRDv2/fail", "verdict": "real", "fields": ["tax", "gross", "due"], "note": "Same invoice as 2.0."},
+  "acme_invoice-42_ZUGFeRD.pdf": {"folder": "ZUGFeRDv1/correct/Konik", "verdict": "real", "fields": ["number", "date", "tax", "gross"], "note": "Number, date and totals of the page and the XML belong to different invoices."},
+  "sample_inofficial_20190125_atgp_factur-x_v_1_0.pdf": {"folder": "ZUGFeRDv2/correct/PHP_@gpFacturX", "verdict": "real", "fields": ["number", "date", "net", "tax", "gross", "due", "iban", "vatId"], "note": "A German page with the XML of a French invoice."},
+  "zugferd_2p1_BASIC-WL_Einfach.pdf": {"folder": "ZUGFeRDv2/correct/symtrax/Beispiele/BASIC WL", "verdict": "real", "fields": ["iban"], "note": "Page: IBAN starts with DE20, XML: FR20; the remaining characters are the same."},
+  "ZUGFeRD_1p0_COMFORT_Rechnungskorrektur.pdf": {"folder": "ZUGFeRDv1/correct/Intarsys", "verdict": "undecidable", "fields": ["due"], "note": "XML: 0.00 due. The page names no amount due, only a final amount of -8.79."},
+  "ZUGFeRD_1p0_EXTENDED_Rechnungskorrektur.pdf": {"folder": "ZUGFeRDv1/correct/Intarsys", "verdict": "undecidable", "fields": ["due"], "note": "Same invoice as COMFORT."}
+ }
+}
